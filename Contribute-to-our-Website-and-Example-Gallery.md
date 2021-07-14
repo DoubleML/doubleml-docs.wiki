@@ -4,7 +4,7 @@ Find informations and hints that might help you in case you are interested in co
 
 To get in touch with us, please open a new issue in our GitHub repository of the online documentation https://github.com/DoubleML/doubleml-docs. Please tell us in the issue what you plan to contribute: What do you want to change in the documentation (e.g., fix a typo in the [User Guide](https://docs.doubleml.org/stable/guide/guide.html) or add a new chapter?) or what kind of example do you want to add to the [Example Gallery](https://docs.doubleml.org/stable/examples/index.html). 
 
-## Example Gallery
+## Step-by-Step: Add an Example to the [DoubleML Example Gallery](https://docs.doubleml.org/stable/examples/index.html)
 
 We are continuously extending our [Example Gallery](https://docs.doubleml.org/stable/examples/index.html) and encourage contributors to add reproducible notebooks in either R or Python or both languages.
 
@@ -15,7 +15,8 @@ Main steps for adding an example to the gallery
 * The notebook example itself is a Jupyter Notebook (with a Python or R Kernel) that you add to the directory `doubleml-docs/doc/examples/`.
 * The title of the notebook should start with the language you use.
   + "R: Evaluation of a randomized controlled trial"
-* Add the notebook to `doubleml-docs/doc/examples/index.rst` in order to have it listed in the Sandbox section of our the gallery. Once we have reviewed the example, we will add it to the main sections (R, Python or both). 
+* Add the notebook to `doubleml-docs/doc/examples/index.rst` in order to have it listed in the Sandbox section of our the gallery.
+* Once you are done with all chaneges, open a pull request and tag us for review. Once we have reviewed the example, we will add it to the main sections (R, Python or both). 
 
 In case you have any questions while working on the examples, just contact us, e.g., by tagging [@MalteKurz](https://github.com/MalteKurz) or [@PhilippBach](https://github.com/PhilippBach/) in the GitHub issue.
 
