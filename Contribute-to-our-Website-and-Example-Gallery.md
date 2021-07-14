@@ -4,7 +4,7 @@ Find informations and hints that might help you in case you are interested in co
 
 To get in touch with us, please open a new issue in our GitHub repository of the online documentation https://github.com/DoubleML/doubleml-docs. Please tell us in the issue what you plan to contribute: What do you want to change in the documentation (e.g., fix a typo in the [User Guide](https://docs.doubleml.org/stable/guide/guide.html) or add a new chapter?) or what kind of example do you want to add to the [Example Gallery](https://docs.doubleml.org/stable/examples/index.html). 
 
-## Step-by-Step: Add an Example to the [DoubleML Example Gallery](https://docs.doubleml.org/stable/examples/index.html)
+## Step-by-Step Guide: Add an Example to the [DoubleML Example Gallery](https://docs.doubleml.org/stable/examples/index.html)
 
 We are continuously extending our [Example Gallery](https://docs.doubleml.org/stable/examples/index.html) and encourage contributors to add reproducible notebooks in either R or Python or both languages.
 
