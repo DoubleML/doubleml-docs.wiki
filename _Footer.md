@@ -1,0 +1,1 @@
+We thank all contributors for their efforts and for their compliance with our [Code of Conduct](https://github.com/DoubleML/doubleml-docs/wiki/DoubleML-Code-of-Conduct).
