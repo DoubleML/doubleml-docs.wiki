@@ -1,4 +1,4 @@
-Find informations and hints that might help you in case you are interested in contributing to our [website](https://docs.doubleml.org/stable/index.html), [Python API](https://docs.doubleml.org/stable/api/api.html)) and [Example Gallery](https://docs.doubleml.org/stable/examples/index.html). 
+Find informations and hints that might help you in case you are interested in contributing to our [website](https://docs.doubleml.org/stable/index.html) and [Example Gallery](https://docs.doubleml.org/stable/examples/index.html). 
 
 ## Get in touch with us 💬 
 
