@@ -19,6 +19,6 @@ So please use the common workflows to contribute directly to the package (R: [pk
 
 ## Contribution to Package Source Code
 
-[TODO]
+[Visit our short guide on how to contribute to the DoubleML Source Code](https://github.com/DoubleML/doubleml-docs/wiki/Contribute-to-the-DoubleML-Package-Source-Code
 
 ##
