@@ -15,7 +15,7 @@ Main steps for adding an example to the gallery
 * The notebook example itself is a Jupyter Notebook (with a Python or R Kernel) that you add to the directory `doubleml-docs/doc/examples/`.
 * The title of the notebook should start with the language you use.
   + "R: Evaluation of a randomized controlled trial"
-* Helpful resources: A helpful resource to structure your case study might be the [DoubleML](https://docs.doubleml.org/stable/workflow/workflow.html) and the already existing examples in the [gallery](https://docs.doubleml.org/stable/examples/index.html)
+* Helpful resources: A helpful resource to structure your case study might be the [DoubleML](https://docs.doubleml.org/stable/workflow/workflow.html), the already existing examples in the [gallery](https://docs.doubleml.org/stable/examples/index.html) and [the user guide](https://docs.doubleml.org/stable/guide/guide.html).
 * Add the notebook to `doubleml-docs/doc/examples/index.rst` in order to have it listed in the Sandbox section of our the gallery.
 * Once you are done with all chaneges, open a pull request and tag us for review. Once we have reviewed the example, we will add it to the main sections (R, Python or both). 
 
