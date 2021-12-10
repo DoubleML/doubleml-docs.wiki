@@ -23,4 +23,4 @@ In case you have any questions while working on the examples, just contact us, e
 
 ## Code of Conduct
 
-Contributors to DoubleML are required to comply to our code of conduct.
+Contributors to DoubleML are required to comply to our [Code of Conduct](https://github.com/DoubleML/doubleml-docs/wiki/DoubleML-Code-of-Conduct).
